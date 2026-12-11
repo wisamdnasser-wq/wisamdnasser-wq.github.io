@@ -25,14 +25,14 @@ nav {
     flex-wrap: wrap;
     grid-area: nav;
     background-image: linear-gradient(to top,rgb(15, 15, 15),rgb(25, 25, 25),rgb(50, 50, 50),rgb(100, 100, 100),rgb(150,150,150),rgb(200,200,200),rgb(250,250,250));
-    color: gray;
+    
 }
 
 nav a:link {
     display: block;
     padding: 4px 1.6rem;
     text-decoration: none;
-    color: gray;
+    color: #fce26a;
 }
 
 nav a:visited {
