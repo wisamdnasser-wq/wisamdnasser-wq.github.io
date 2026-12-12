@@ -1,5 +1,10 @@
 html {
     scroll-behavior: smooth;
+    box-sizing: border-box;
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
 }
 
 body {
@@ -10,15 +15,18 @@ body {
     font-size: 1.2em;
     line-height: 1.5;
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-areas: 
     "nav"
     "header"
     "main"
     "footer";
     margin: 0;
+    overflow-x: hidden;
     background-image: linear-gradient(to bottom, #071a34,#0A2543,#0A2543,#112746,#112746,#072a65,#092e6d,#093786);
     color: white;
 }
+
 nav {
     display: flex;
     justify-content: space-around;
@@ -69,6 +77,7 @@ header h1 {
 .grid1 {
     grid-area: main;
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-areas: 
     "box1"
     "box2"
@@ -81,15 +90,17 @@ header h1 {
     "box9";
     row-gap: 2rem;
 }
-.box1{grid-area: box1;}
-.box2{grid-area: box2;}
-.box3{grid-area: box3;}
-.box4{grid-area: box4;}
-.box5{grid-area: box5;}
-.box6{grid-area: box6;}
-.box7{grid-area: box7;}
-.box8{grid-area: box8;}
-.box9{grid-area: box9;}
+
+.box1 { grid-area: box1; min-width: 0; }
+.box2 { grid-area: box2; min-width: 0; }
+.box3 { grid-area: box3; min-width: 0; }
+.box4 { grid-area: box4; min-width: 0; }
+.box5 { grid-area: box5; min-width: 0; }
+.box6 { grid-area: box6; min-width: 0; }
+.box7 { grid-area: box7; min-width: 0; }
+.box8 { grid-area: box8; min-width: 0; }
+.box9 { grid-area: box9; min-width: 0; }
+
 figure {
     margin: 0;
     padding: 0;
@@ -102,6 +113,7 @@ figure {
 .aside {
     grid-area: aside;
 }
+
 .container {
     padding: 0 1rem;
 }
@@ -125,7 +137,7 @@ code {
 footer {
     grid-area: footer;
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     row-gap: 2rem;
     padding: 2rem 1rem 2rem 1rem;
 }
@@ -163,9 +175,10 @@ footer details a:before {
 a {
     color: #F3D186;
 }
+
 .col-3 {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
 }
 
 .center {
@@ -178,9 +191,9 @@ figcaption {
 
 .video-container1 {
     position: relative;
-    width: 480px;
-    height: 360px; 
-    max-width: 100%;
+    width: 100%;
+    padding-bottom: 75%;
+    height: 0;
     overflow: hidden;
     margin: 0 auto 2rem auto;
 }
@@ -192,6 +205,7 @@ figcaption {
     overflow: hidden;
     margin-bottom: 2rem;
 }
+
 .video-container3 {
     position: relative;
     padding-bottom: 140%;
@@ -199,6 +213,7 @@ figcaption {
     overflow: hidden;
     margin-bottom: 2rem;
 }
+
 .video-container4 {
     position: relative;
     padding-bottom: 56.25%;
@@ -231,20 +246,6 @@ audio {
     width: 100%;
     max-width: 100%;
 }
-@media screen and (min-width: 480px) {
-    html, body {
-        overflow-x: hidden;
-    }
-
-    img {
-        display: block !important;
-        width: 100vw !important;
-        max-width: 100vw !important;
-        height: auto !important;
-        margin-left: calc(50% - 50vw) !important;
-    }
-}
-
 
 @media screen and (min-width: 37.5rem) {
     .padd-top-9 article {
@@ -259,7 +260,7 @@ audio {
     }
 
     .col-3 {
-        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         justify-content: space-around;
         column-gap: 2rem;
     }
@@ -279,7 +280,7 @@ audio {
     .grid1 {
         grid-area: main;
         display: grid;
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         grid-template-areas: 
         "box1 box1"
         "box3 box2"
@@ -288,15 +289,15 @@ audio {
         "box8 box8"
         "box9 box9";
         row-gap: 2rem;
-        justify-content:space-between;
+        justify-content: space-between;
     }
+
     article ul li,
     article p {
         margin: 20px;
         text-align: left;
         font-size: 1.1rem;
     }
-
 }
 
 @media screen and (min-width: 60rem) {
@@ -309,12 +310,14 @@ audio {
         display: block;
         margin-top: 5rem;
     }
+
     article ul li,
     article p {
         margin: 20px;
         text-align: left;
         font-size: 1.2em;
     }
+
     header h1 {
         font-size: 2.5rem;
         padding: 0 3rem;
