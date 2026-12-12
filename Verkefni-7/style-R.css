@@ -232,6 +232,14 @@ audio {
     width: 100%;
     max-width: 100%;
 }
+@media screen and (max-width: 480px) {
+    header img,
+    .box1 img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+}
 
 @media screen and (min-width: 37.5rem) {
     .padd-top-9 article {
