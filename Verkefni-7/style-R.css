@@ -19,11 +19,11 @@ body {
     background-image: linear-gradient(to bottom, #071a34,#0A2543,#0A2543,#112746,#112746,#072a65,#092e6d,#093786);
     color: white;
 }
-
 nav {
     display: flex;
-    flex-direction: column;
-    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    background: #F8101A;
     grid-area: nav;
     background-image: linear-gradient(to right,#093786,#093786,#093786,#092e6d,#092e6d,#072a65,#112746,#0A2543,#071a34,#051326,#020b17,#020810,#020810,#020810,#020810, #020810,#020810,#020810,#020810,#020b17,#051326,#071a34,#0A2543,#112746,#072a65,#092e6d,#092e6d,#093786,#093786,#093786);
     color: #f9f7ec;
