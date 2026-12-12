@@ -47,7 +47,7 @@ nav a:hover {
 }
 
 img {
-    max-width: 100%;
+    width: 100%;
     height: auto;
     
 }
@@ -232,7 +232,7 @@ audio {
     width: 100%;
     max-width: 100%;
 }
-@media screen and (max-width: 480px) {
+@media screen and (min-width: 480px) {
     html, body {
         overflow-x: hidden;
     }
